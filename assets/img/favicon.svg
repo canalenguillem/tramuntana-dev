@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#141e30"/>
+      <stop offset="100%" style="stop-color:#0a0f1a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fondo con esquinas redondeadas -->
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+
+  <!-- Barra superior de la T — en naranja -->
+  <rect x="10" y="14" width="44" height="8" rx="3" fill="#e8622a"/>
+
+  <!-- Palo vertical de la T — en blanco -->
+  <rect x="26" y="22" width="12" height="28" rx="3" fill="#ffffff"/>
+
+  <!-- Punto de acento bajo el palo (guiño al punto de la i / logotipo) -->
+  <rect x="26" y="53" width="12" height="4" rx="2" fill="#e8622a"/>
+</svg>

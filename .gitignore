@@ -1,0 +1,13 @@
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (por si se añaden herramientas de build)
+node_modules/
+
+# Backups
+*.bak
